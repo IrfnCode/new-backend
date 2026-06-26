@@ -1,0 +1,16 @@
+# environment variables - JANGAN di-commit
+.env
+.env.*
+!.env.example
+
+# dependencies
+node_modules/
+
+# data cache/store
+data/
+
+# macOS
+.DS_Store
+
+# jetbrains
+.idea/
